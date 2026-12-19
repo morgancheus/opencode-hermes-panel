@@ -1,11 +1,16 @@
 # opencode-hermes-panel
 
 [![npm version](https://img.shields.io/npm/v/opencode-hermes-panel)](https://www.npmjs.com/package/opencode-hermes-panel)
+[![CI](https://github.com/morgancheus/opencode-hermes-panel/actions/workflows/ci.yml/badge.svg)](https://github.com/morgancheus/opencode-hermes-panel/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/opencode-hermes-panel)](LICENSE)
 
 Psychoscript GUI plugin for OpenCode Desktop (Rune, contract 1.22): Hermes Agent webapp in a right-side
 dock with a vertical Hermes tab on the window's right edge (flush to the panel's left border when open),
 auto-start of the local gateway and one-use launch-link sign-in.
+
+![Demo: opening the Hermes dock in OpenCode Desktop, switching to wide mode and closing it](https://raw.githubusercontent.com/morgancheus/opencode-hermes-panel/main/docs/demo.gif)
+
+*Click the Hermes tab, chat in the docked webapp, switch width with `⤢`/`⤡`, close with the tab.*
 
 - **No build step, no runtime dependencies** — only OpenCode's built-in `@opencode/plugin` and `@opencode/ui`.
 - **GUI-only package** — `exports["./gui-experimental"]` points to `./gui/plugin.toml`.

@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in opencode-hermes-panel does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please remove personal info, tokens and clinical data from logs/screenshots.
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: From plugin.toml or Settings → Extensions → Plugins
+      placeholder: "2.2.0"
+    validations:
+      required: true
+  - type: input
+    id: opencode-version
+    attributes:
+      label: OpenCode Desktop version
+      placeholder: "2.6.4"
+    validations:
+      required: true
+  - type: input
+    id: hermes-version
+    attributes:
+      label: Hermes Agent version
+      placeholder: "1.0.7"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, expected vs actual, relevant diagnostics from the panel.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Plugin options
+      description: Paste the `opencode.json(c)` plugins entry (without tokens/secrets), if you configured any.
+      render: jsonc

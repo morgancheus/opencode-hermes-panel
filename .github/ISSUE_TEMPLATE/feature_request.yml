@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement for opencode-hermes-panel
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Optional sketch, option name, or behavior.
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: Area
+      options:
+        - label: Panel layout / UX
+        - label: Hermes gateway / paths / options
+        - label: Cross-platform (Windows / Linux)
+        - label: Documentation / examples
