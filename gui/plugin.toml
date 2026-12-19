@@ -1,0 +1,7 @@
+id = "hermes-panel"
+version = "2.2.0"
+name = "Hermes panel"
+description = "Hermes Agent в собственной док-панели OpenCode: встроенная web-поверхность (ui.embed) без панели браузера, вертикальная закладка Hermes у правого края окна (при открытой панели — вплотную к её левому краю), автозапуск gateway и вход по одноразовой ссылке."
+contract = "1.22"
+entry = "init.js"
+capabilities = ["process", "network", "embeds"]

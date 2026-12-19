@@ -1,0 +1,30 @@
+{
+  "name": "opencode-hermes-panel",
+  "version": "2.2.0",
+  "description": "Hermes Agent in a docked OpenCode Desktop panel (Psychoscript GUI plugin)",
+  "type": "commonjs",
+  "license": "MIT",
+  "files": [
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "psychoscript",
+    "hermes",
+    "hermes-agent"
+  ],
+  "engines": {
+    "opencode": ">=2.6.4"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.js"
+  }
+}
