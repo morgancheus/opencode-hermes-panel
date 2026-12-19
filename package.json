@@ -1,7 +1,7 @@
 {
   "name": "opencode-hermes-panel",
   "version": "2.2.0",
-  "description": "Hermes Agent in a docked OpenCode Desktop panel (Psychoscript GUI plugin)",
+  "description": "Hermes Agent web UI inside an OpenCode Desktop right-dock panel — Psychoscript GUI plugin for OpenCode 2.6.4+",
   "type": "commonjs",
   "license": "MIT",
   "files": [
@@ -26,5 +26,17 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "check": "node scripts/check.js"
+  },
+  "author": "Bogdan Morgunov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morgancheus/opencode-hermes-panel.git"
+  },
+  "homepage": "https://github.com/morgancheus/opencode-hermes-panel#readme",
+  "bugs": {
+    "url": "https://github.com/morgancheus/opencode-hermes-panel/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
