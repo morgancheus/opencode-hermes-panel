@@ -1,5 +1,8 @@
 # opencode-hermes-panel
 
+[![npm version](https://img.shields.io/npm/v/opencode-hermes-panel)](https://www.npmjs.com/package/opencode-hermes-panel)
+[![license](https://img.shields.io/npm/l/opencode-hermes-panel)](LICENSE)
+
 Psychoscript GUI plugin for OpenCode Desktop (Rune, contract 1.22): Hermes Agent webapp in a right-side
 dock with a vertical Hermes tab on the window's right edge (flush to the panel's left border when open),
 auto-start of the local gateway and one-use launch-link sign-in.
@@ -16,8 +19,6 @@ auto-start of the local gateway and one-use launch-link sign-in.
 
 ## Install
 
-After publishing to npm:
-
 ```sh
 opencode plugin add opencode-hermes-panel@latest
 ```
@@ -25,7 +26,7 @@ opencode plugin add opencode-hermes-panel@latest
 Then fully quit OpenCode Desktop, relaunch and confirm **Enable plugin Hermes panel**
 (capabilities: `process`, `network`, `embeds`).
 
-Before publishing, load a local checkout directly in `~/.config/opencode/opencode.jsonc`:
+Or load a local checkout directly in `~/.config/opencode/opencode.jsonc`:
 
 ```jsonc
 {
